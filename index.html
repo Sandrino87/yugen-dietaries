@@ -1,12 +1,5 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1A1612">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Dietaries">
-<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<!doctype html><html><head><meta charset=utf8><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Yūgen"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#111111"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Crect width=%22180%22 height=%22180%22 rx=%2236%22 fill=%22%23111%22/%3E%3Ctext x=%2290%22 y=%22118%22 font-size=%2296%22 text-anchor=%22middle%22 fill=%22%23e8d3a0%22 font-family=%22serif%22%3E幽%3C/text%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Crect width=%22180%22 height=%22180%22 rx=%2236%22 fill=%22%23111%22/%3E%3Ctext x=%2290%22 y=%22118%22 font-size=%2296%22 text-anchor=%22middle%22 fill=%22%23e8d3a0%22 font-family=%22serif%22%3E幽%3C/text%3E%3C/svg%3E"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.wtop{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-bottom:4px}.wglass{font-weight:700;font-size:.8rem;letter-spacing:.02em;padding:3px 9px;border-radius:99px;background:#7a1f3d;color:#fff}.wpour{display:flex;gap:8px;flex-wrap:wrap;font-size:.85rem}.wpour i{font-style:normal;opacity:.65}.wbox{border:1px solid rgba(122,31,61,.25);background:rgba(122,31,61,.06);border-radius:12px;padding:10px}.wbt{font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:#7a1f3d;margin-bottom:6px}.wbg{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:6px}.wtile{background:#fff;border-radius:9px;padding:7px 9px;display:flex;flex-direction:column}.wtile i{font-style:normal;font-size:.72rem;opacity:.6}.wtile b{font-size:1.1rem}.wtile small{font-size:.68rem;color:#a33}.wtile.big{grid-column:1/-1}.wcur{background:rgba(200,160,60,.1);border-radius:10px;padding:8px 10px}.wmore summary{cursor:pointer;font-size:.8rem;opacity:.7;margin-top:4px}.wdl{margin-top:4px}
+</style></head><body>
 <title>Yūgen Dietaries</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +41,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15p
 .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .warn{background:var(--accentSoft);border-radius:12px;padding:10px 12px;font-size:13.5px}
 .warn b{color:var(--accent)}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;box-shadow:0 6px 16px -12px rgba(0,0,0,.35)}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;box-shadow:0 6px 16px -12px rgba(0,0,0,.35)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
 .tabs button{font:inherit;font-weight:700;font-size:14px;padding:10px 4px;border:none;border-radius:10px;background:none;color:var(--ink);cursor:pointer;line-height:1.15}
 .tabs button[aria-selected="true"]{background:var(--accent);color:#fff}
@@ -204,17 +197,37 @@ mark{background:var(--hl);color:var(--ink);border-radius:3px;padding:0 2px}
 .prog div{height:100%;background:var(--ok);border-radius:99px;transition:width .3s}
 .copy{font:inherit;font-weight:700;font-size:14px;border:none;border-radius:12px;padding:11px;background:var(--ink);color:var(--bg);cursor:pointer}
 .rm{font:inherit;font-size:12px;background:none;border:none;color:var(--mute);cursor:pointer;text-decoration:underline;padding:0}
-@media (max-width:480px){.tiles{gap:4px}.tile b{font-size:23px}.tile span{font-size:9.5px}.tabs button{font-size:12.5px}}
+@media (max-width:480px){.tiles{gap:4px}.tile b{font-size:23px}.tile span{font-size:9.5px}.tabs button{font-size:11.5px;padding:10px 2px}.tabs .cnt{margin-left:2px;padding:0 4px}}
+.wchip{font:inherit;font-size:12.5px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 10px;cursor:pointer;text-align:left}
+.wchip small{color:var(--mute);font-size:11px}
+.wchip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wpair{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.wpair>b{font-size:13.5px}
+.wrow{display:flex;flex-direction:column;gap:5px}
+.wpair .wrow:nth-of-type(2) .wchip{border-style:dashed}
+.gsum{padding:12px 14px;display:flex;gap:10px;align-items:center}
+.wmeta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-top:5px}
+.wmeta .course{margin-top:0}
+.wprice{font-weight:700;font-size:13px;font-variant-numeric:tabular-nums;margin-right:2px}
+.wone{font-size:14.5px;font-weight:500;padding-top:10px}
+.wsec{display:flex;flex-direction:column;gap:5px}
+.wwhy{margin:0;padding-left:18px;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
+.pks{display:flex;flex-wrap:wrap;gap:5px}
+.pk{font-size:12.5px;font-weight:500;border-radius:7px;padding:3px 8px;background:var(--okBg);color:var(--ok)}
+.pks.dash .pk{background:none;border:1.5px dashed var(--mute);color:var(--ink)}
+.wdiet{background:var(--card);border-radius:12px;padding:0 10px}
+.wflag{display:flex;flex-direction:column;gap:3px;background:var(--noBg);border-radius:10px;padding:8px 10px;font-size:13px}
+.wflag b{color:var(--no)}
+select{font:inherit;font-size:15px;width:100%;border:1.5px solid var(--line);border-radius:12px;background:var(--card2);color:var(--ink);padding:10px 12px}
+.wine:target,.wine.flash{scroll-margin-top:80px}
 @media (prefers-reduced-motion:reduce){.chev,.tile,.prog div{transition:none}.flash{animation:none}}
 </style>
 
-</head>
-<body>
 <div class="wrap">
   <header class="head">
-    <div class="eyebrow">Food Notes 2026 · 41 dishes</div>
+    <div class="eyebrow">Food Notes 2026 · 41 dishes · Wine BTG Dec 2026 · 36 wines</div>
     <h1>Yūgen <span>Dietaries</span></h1>
-    <p>Pick the table's needs or type an ingredient. Every “no” tells you where it is, why it's there, and what to ask the chef.</p>
+    <p>Pick the table's needs or type an ingredient. Every “no” tells you where it is, why it's there, and what to ask the chef. Wine tab: every glass, with the why and what it goes with.</p>
   </header>
 
   <div class="warn"><b>Real allergy? Always confirm with the kitchen.</b> Built from the Food Notes. Recipes change, and the notes say nothing about cross-contact (shared fryer, shared grill).</div>
@@ -223,7 +236,8 @@ mark{background:var(--hl);color:var(--ink);border-radius:3px;padding:0 2px}
     <button type="button" role="tab" id="t-menu" aria-selected="false">Menu</button>
     <button type="button" role="tab" id="t-diet" aria-selected="true">Dietary</button>
     <button type="button" role="tab" id="t-ing" aria-selected="false">Ingredient</button>
-    <button type="button" role="tab" id="t-chef" aria-selected="false">Chef list<span class="cnt" id="qcount">0</span></button>
+    <button type="button" role="tab" id="t-wine" aria-selected="false">Wine</button>
+    <button type="button" role="tab" id="t-chef" aria-selected="false" hidden style="display:none">Chef list<span class="cnt" id="qcount">0</span></button>
   </nav>
 
   <div class="seg" id="seg">
@@ -261,8 +275,8 @@ mark{background:var(--hl);color:var(--ink);border-radius:3px;padding:0 2px}
         <li><b style="color:var(--ok)">✓ Stated</b>: the Food Notes say it explicitly.</li>
         <li><b style="color:var(--prob)">✓ Confirm</b>: no conflicting ingredient in the notes, but they don't declare it. Fine for a preference; for an allergy, ask.</li>
         <li><b style="color:var(--mod)">↺ Adapt</b>: the notes say the kitchen can remove or swap it. Write it on the docket.</li>
-        <li><b style="color:var(--ask)">? Ask</b>: the notes are unclear or contradict themselves. These questions are already on the Chef list.</li>
-        <li><b style="color:var(--no)">✕ No</b>: it contains the ingredient and the notes don't say it can come off. You can still add “can it be done without?” to the Chef list.</li>
+        <li><b style="color:var(--ask)">? Ask</b>: the notes are unclear or contradict themselves. Check with the kitchen.</li>
+        <li><b style="color:var(--no)">✕ No</b>: it contains the ingredient and the notes don't say it can come off. You can still ask the kitchen if it can be done without.</li>
       </ul>
       <p><b>Diets in one line.</b> Pescatarian: no meat, fish ok. Buddhist vegetarian: no meat and no onion/garlic. Jain: no meat, egg, onion/garlic, honey; strict Jains also avoid root vegetables. Kosher-style: no pork, shellfish or meat with dairy; the kitchen is not certified. Coeliac: a medical condition, even a crumb counts, so always ask about shared fryers.</p>
       <p>With several needs at once, a dish takes its worst verdict, because one wrong ingredient is enough to make it unservable.</p>
@@ -287,6 +301,22 @@ mark{background:var(--hl);color:var(--ink);border-radius:3px;padding:0 2px}
       <div class="bh"><h2><span class="num">2</span>Result</h2></div>
       <div id="out2"></div>
     </section>
+  </div>
+
+  <!-- TAB WINE -->
+  <div id="p-wine" class="panel" hidden>
+    <section class="block">
+      <div class="bh"><h2><span class="num">1</span>Find the glass</h2><button class="btn" id="wclear" type="button">Clear</button></div>
+      <input type="search" id="wq" placeholder="Search: grape, region, “oyster”, “pepper”…" autocomplete="off" autocapitalize="off">
+      <div class="chips" id="wcats"></div>
+      <div class="sub">The guest wants</div><div class="chips" id="wfs"></div>
+      <div class="sub">It goes with</div>
+      <select id="wdish"><option value="">Any dish</option></select>
+      <div class="seg" id="wsort"><button type="button" data-s="list" aria-pressed="true">List order</button><button type="button" data-s="price" aria-pressed="false">Cheapest first</button></div>
+    </section>
+    <div class="warn"><b>Every wine:</b> contains alcohol and sulphites, and is naturally gluten free. Vegan depends on how it was fined (egg white, milk or fish can be used to clear wine), and the notes almost never say.</div>
+    <div id="wcheck"></div>
+    <div id="outW" class="panel" style="gap:12px"></div>
   </div>
 
   <!-- TAB 3 -->
@@ -516,7 +546,7 @@ const META={
  O:{k:"ok",t:"Yes, stated",p:"STATED",s:"✓",d:"The Food Notes say so"},
  P:{k:"prob",t:"Yes, confirm",p:"CONFIRM",s:"✓",d:"No conflict, but not declared"},
  M:{k:"mod",t:"Can adapt",p:"ADAPT",s:"↺",d:"With a change on the docket"},
- A:{k:"ask",t:"Ask chef",p:"ASK",s:"?",d:"Unclear in the notes · on the Chef list"},
+ A:{k:"ask",t:"Ask chef",p:"ASK",s:"?",d:"Unclear in the notes · ask the kitchen"},
  N:{k:"no",t:"No",p:"NO",s:"✕",d:"Contains the ingredient"}};
 const ORDER=["O","P","M","A","N"];
 const MEAT=/\b(beef|wagyu|chicken|duck|pork|char siu|karubi|bavette|sirloin|scotch fillet|gelatine)\b|\bXO\b/i;
@@ -696,6 +726,8 @@ function buildQuestions(){
   GENERAL.forEach(([dish,t])=>add("g|"+t,t,dish,"General","general"));
   const seenQ=new Set();Object.entries(ADAPT).forEach(([pre,A])=>{const obj=A==="WAGYU"?WAGYU:A;const d=D.find(x=>x[2].toLowerCase().startsWith(pre));
     Object.values(obj).forEach(a=>{if(a.q&&!seenQ.has(a.q)){seenQ.add(a.q);add("a|"+a.q,a.q,A==="WAGYU"?"Wagyu (all cuts)":d[2],"How to adapt","adapt")}})});
+  wineFlags().forEach(f=>add("w|"+f.q,f.q,f.w.n,"Wine notes","wine"));
+  WINE_GENERAL.forEach(([d,t])=>add("w|"+t,t,d,"Wine notes","wine"));
   custom.forEach(c=>add("c|"+c.dish+"|"+c.text,c.text,c.dish,c.label,"added"));
   return [...map.values()];
 }
@@ -764,7 +796,7 @@ function adaptHTML(a){
   const [ic,lab]=AT[a.t];
   return `<div class="adapt"><div class="ah"><span class="atype">${ic} ${lab}</span><span>${esc(a.how)}</span></div>
   <div class="where"><span class="k">Guest gets</span><div>${esc(a.get)}</div><span class="k">Why it works</span><div class="whyt">${esc(a.why)}</div><span class="k">Docket</span><div><code class="dk">${esc(a.dk)}</code></div></div>
-  ${a.q?`<div class="askq"><q>${esc(a.q)}</q><span class="qd">on the Chef list</span></div>`:""}</div>`;
+  ${a.q?`<div class="askq"><q>${esc(a.q)}</q><span class="qd">ask the kitchen</span></div>`:""}</div>`;
 }
 function rowHTML(d,k,c,n){
   let h=`<div class="dr"><div class="drh"><span class="pill s-${META[c].k}">${META[c].s} ${META[c].p}</span><b>${LBL[k]}</b></div>`;
@@ -775,10 +807,10 @@ function rowHTML(d,k,c,n){
     if(c==="M"){const a=adaptFor(d,k);if(a)h+=adaptHTML(a)}
     if(c==="N"&&f.length){
       f.forEach(x=>{const core=isCore(d,x.term,x.seg),v=ans[wkey(d,x.term)];
-        h+=`<div class="askq"><q>${core?`${esc(x.term)} is the main ingredient: it can't come off.`:v==="no"?`Chef: it can't be done without the ${esc(x.term)}.`:`Can it be done without the ${esc(x.term)}?`}</q>${core||v==="no"?"":`<span class="qd">on the Chef list</span>`}</div>`});
+        h+=`<div class="askq"><q>${core?`${esc(x.term)} is the main ingredient: it can't come off.`:v==="no"?`Chef: it can't be done without the ${esc(x.term)}.`:`Can it be done without the ${esc(x.term)}?`}</q>${core||v==="no"?"":`<span class="qd">ask the kitchen</span>`}</div>`});
     }
     if(c==="M"&&n.startsWith("chef confirmed"))h+=`<div class="askq" style="background:var(--okBg)"><q>Chef confirmed: write “NO ${esc(n.replace("chef confirmed: can be done without ","").toUpperCase())}” on the docket.</q></div>`;
-    if(c==="A"&&d[5][k])h+=`<div class="askq"><q>Already on the Chef list</q></div>`;
+    if(c==="A"&&d[5][k])h+=`<div class="askq"><q>Ask the kitchen</q></div>`;
   }
   return h+"</div>";
 }
@@ -894,7 +926,7 @@ const MENU=[
   ["Grilled Edamame","","11","spring onion oil, shichimi",["grilled edamame"]],
   ["Prawn Toast","I","26","Chinese doughnut, chilli amazu",["prawn toast"]],
   ["Dressed Blue Swimmer Crab","A","38","pickled ginger, furikake, nashi pear",["dressed blue"]],
-  ["Wagyu Beef Tataki","","32","Davidson plum, brown butter ponzu, Sichuan",["wagyu beef tataki"],"The menu says “Sichuan”, the Food Notes don't mention it (Sichuan pepper?). On the Chef list."]]},
+  ["Wagyu Beef Tataki","","32","Davidson plum, brown butter ponzu, Sichuan",["wagyu beef tataki"],"The menu says “Sichuan”, the Food Notes don't mention it (Sichuan pepper?). Ask the kitchen."]]},
  {sec:"Mains",m:"alc",items:[
   ["QLD Giant Grouper","A","56","tomato, green mango & myoga ginger",["qld giant"]],
   ["XO Pippies","A","44","Chinese doughnut, curry leaf & kimchee",["xo pipis"]],
@@ -912,7 +944,7 @@ const MENU=[
   ["Kohlrabi & Fennel Salad","","22","green apple, celery, Thai basil",["kohlrabi"]],
   ["Fried Eggplant","","22","bonito ponzu, itogaki",["fried eggplant"]],
   ["Silken Tofu","","22","pickled chilli, sambal kecap & coriander",["silken tofu"]],
-  ["Stir Fried Broccolini","","22","ginger flower, chilli, mushroom & shaoxing",["stir fried broccolini"],"The menu lists mushroom and no oyster sauce; the Food Notes say oyster sauce and no mushroom. On the Chef list."]]},
+  ["Stir Fried Broccolini","","22","ginger flower, chilli, mushroom & shaoxing",["stir fried broccolini"],"The menu lists mushroom and no oyster sauce; the Food Notes say oyster sauce and no mushroom. Ask the kitchen."]]},
  {sec:"Vegan menu",m:"alc",note:"From the vegan & vegetarian menu (no prices on this page)",items:[
   ["Jonella Farm Asparagus","","","den miso, nori & sesame",["jonella farm asparagus"]],
   ["Vegan Tempeh Skewer","","","roasted shallot & pickled fennel",["vegan tempeh"]],
@@ -993,6 +1025,7 @@ function renderMenu(){
       e.res.forEach(([k,c,n,d])=>det+=rowHTML(d,k,c,n));
       e.hits.forEach(h=>det+=`<div class="dr"><div class="drh"><span class="pill s-no">✕ NO</span><b>Avoid: ${esc(h.x.t)}</b></div>${whereHTML(h.found,h.x.re)}</div>`);
       e.rels.forEach(r=>det+=`<div class="dr"><div class="drh"><span class="pill s-mod">! FAMILY</span><b>Avoid: ${esc(r.x.t)}</b></div>${relHTML(r.list,r.x)}</div>`);
+      det+=menuWineHTML(it[0]);
       it.refs.forEach(d=>det+=`<div class="dish-desc"><div><b>${esc(d[2])}:</b> ${esc(d[3])}</div><div><b>Components:</b> ${esc(d[4])}</div></div>`);
       items+=`<details class="mi st-${active?e.w:"O"}"><summary><div class="mrow"><span class="mname">${ok}${esc(it[0])}${it[1]?` <span class="orig">(${it[1]})</span>`:""}</span>${it[2]?`<span class="mprice">${esc(it[2])}</span>`:""}</div>${it[3]?`<div class="mdesc">${esc(it[3])}</div>`:""}${tg.length?`<div class="mtags">${tg.join("")}</div>`:""}</summary><div class="body">${det}</div></details>`;
     });
@@ -1003,7 +1036,7 @@ function renderMenu(){
   if(active)top+=`<div class="mcount"><span class="s-ok">✓ ${cnt.ok}</span><span class="s-mod">↺ ${cnt.M}</span><span class="s-ask">? ${cnt.A}</span><span class="s-no">✕ ${cnt.N}</span></div><button type="button" class="toggle" id="hideNo" aria-pressed="${hideNo}">${hideNo?"Show":"Hide"} ✕ dishes</button>`;
   else top+=`<div class="hint">Choose the table's needs above and the menu marks itself. Tap any dish to see what's in it.</div>`;
   top+=`</div>`;
-  out.innerHTML=`<div class="menu-card">${top}${body}<div class="hint" style="padding-bottom:10px">↺ means the Food Notes say the kitchen can adapt it: always confirm with the chef when you send the order. (A) (I) (M) as printed on the menu: probably Australian, Imported, Mixed. ≠ Food Notes means the printed menu and the notes disagree; those questions are on the Chef list.</div></div>`;
+  out.innerHTML=`<div class="menu-card">${top}${body}<div class="hint" style="padding-bottom:10px">↺ means the Food Notes say the kitchen can adapt it: always confirm with the chef when you send the order. (A) (I) (M) as printed on the menu: probably Australian, Imported, Mixed. ≠ Food Notes means the printed menu and the notes disagree; ask the kitchen.</div></div>`;
 }
 function withoutList(){
   const out=[];
@@ -1028,7 +1061,7 @@ function renderChef(){
   const answered=qs.filter(x=>(ans[x.id]||"").trim()).length;
   document.getElementById("qprog").style.width=(qs.length?answered/qs.length*100:0)+"%";
   document.getElementById("qprogtxt").textContent=answered+" of "+qs.length+" answered";
-  const sections=[["notes","From the Food Notes","Where the notes are unclear or contradict themselves"],["adapt","How to adapt","The notes say “can be done”, but not exactly how"],["added","Added by you","“Can it be done without…?” from a No"],["general","General","Things you wanted to understand"]];
+  const sections=[["notes","From the Food Notes","Where the notes are unclear or contradict themselves"],["adapt","How to adapt","The notes say “can be done”, but not exactly how"],["added","Added by you","“Can it be done without…?” from a No"],["general","General","Things you wanted to understand"],["wine","Wine (ask the somm)","Where the Wine BTG notes contradict themselves, plus what they don't say"]];
   let h="";
   sections.forEach(([src,t,sub])=>{
     const list=qs.filter(x=>x.src===src);if(!list.length)return;
@@ -1046,21 +1079,281 @@ function render(){
   save();updCount();
   ALL.forEach(([k])=>document.getElementById("c-"+k).setAttribute("aria-pressed",sel.has(k)));
   document.querySelectorAll("#seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===menu));
-  ["menu","diet","ing","chef"].forEach(t=>{document.getElementById("t-"+t).setAttribute("aria-selected",tab===t);document.getElementById("p-"+t).hidden=tab!==t});
-  document.getElementById("seg").hidden=tab==="chef";
+  ["menu","diet","ing","wine","chef"].forEach(t=>{document.getElementById("t-"+t).setAttribute("aria-selected",tab===t);document.getElementById("p-"+t).hidden=tab!==t});
+  document.getElementById("seg").hidden=tab==="chef"||tab==="wine";
   document.getElementById("needs").hidden=!(tab==="diet"||tab==="menu");
   document.getElementById("needcount").textContent=sel.size?sel.size+" selected":"";
   const ar=document.getElementById("avoidRow");ar.hidden=tab!=="menu";
   ar.innerHTML=tags.length?`Also avoiding: ${tags.map(t=>`<button type="button" class="tag" data-x="${esc(t)}" style="font-size:12.5px;padding:3px 6px 3px 10px">${esc(t)}<span>×</span></button>`).join(" ")} · add more in the <b>Ingredient</b> tab`:`To avoid a specific ingredient too (e.g. coriander), add it in the <b>Ingredient</b> tab.`;
-  tab==="menu"?renderMenu():tab==="diet"?renderDiet():tab==="ing"?renderIng():renderChef();
+  tab==="menu"?renderMenu():tab==="diet"?renderDiet():tab==="ing"?renderIng():tab==="wine"?renderWine():renderChef();
 }
+
+/* ---------- WINE BTG (December 2026) ---------- */
+// PK: dish keys used by the pairings → label + regex on the printed menu names
+const PK={
+ oyster:["Oysters",/oyster/i],caviar:["Caviar",/oscietra|kaluga/i],sashimi:["Sashimi platter",/sashimi/i],tuna:["Tuna tartare",/tuna/i],
+ prawntoast:["Prawn toast",/prawn toast/i],crab:["Swimmer crab",/swimmer crab/i],edamame:["Edamame",/edamame/i],chicken:["Chicken",/chicken/i],
+ eggplant:["Fried eggplant",/eggplant/i],grouper:["Grouper",/grouper/i],karubi:["Karubi",/karubi/i],pippies:["XO pippies",/pippies/i],
+ scallop:["Scallops",/scallop/i],friedrice:["Fried rice",/fried rice/i],kohlrabi:["Kohlrabi salad",/kohlrabi/i],
+ chawanmushi:["Corn chawanmushi (CE)",/jonella farms corn/i],veg:["Vegan menu",/tempeh|kung pao|vegan mushroom|asparagus/i],
+ greens:["Greens",/broccolini|asparagus/i],cesnacks:["CE snacks",/hokkaido scallops|cauliflower lavosh|bluefin tuna|kuih rose/i],
+ fish:["Seasonal fish (CE)",/seasonal fish/i],duck:["Duck spring roll (CE)",/duck spring roll/i],
+ wagyu:["Wagyu steaks",/bavette|sirloin|scotch fillet/i],tofu:["Silken tofu",/silken tofu/i],kungpao:["Kung pao cauliflower",/kung pao/i],
+ choc:["Chocolate mousse",/valrhona/i],namelaka:["Coconut namelaka",/namelaka/i],osmanthus:["Osmanthus apricot mousse",/osmanthus/i],
+ mochi:["Pandan mochi",/pandan/i],bento:["Dessert bento (CE)",/bento/i]};
+const WCAT=[["spk","Sparkling"],["wht","White"],["ros","Rosé"],["ora","Orange"],["red","Red"],["swt","Sweet"],["frt","Fortified"]];
+const WHY_LIGHT="Light tannin and bright acid: it won't fight soy, spice or fish.";
+const WHY_FULL="Tannin + wagyu fat: the fat softens the tannin, the tannin cleans the fat off your palate.";
+// c cat · n name · p producer · v vintage · g grapes · r region · gl glass · $ price · b body · t tasting · sweet: dry|off|sweet
+// one: one line for the table · why: talking points (the why) · wm: winemaking · farm: farming as stated
+// pn: pairings in the notes · pnTxt: as written · ps: Claude's picks (not in the notes) · psWhy · vegan: "nofine"|"" · flag: [[issue, question for the somm]]
+const WINES=[
+ {c:"spk",n:"Dotta Valdobbiadene Superiore Prosecco",p:"Dotta",v:"NV",g:"100% Glera",r:"Valdobbiadene, Veneto, Italy",gl:"Aromatic",$:"120ml $18",b:"",t:"Crisp, crunchy bright fruit, green apple, lightly textural but still fresh.",sweet:"unk",sugar:"Not in the notes. Prosecco can be Brut (dry) or Extra Dry (a touch sweeter): check the label.",
+  one:"Our Prosecco from the hills: fresh, green apple, the easy way to start.",
+  why:["“Superiore” DOCG means it comes only from the steep hills of Conegliano-Valdobbiadene (15 communes), the top tier of Prosecco, not the flat plains.","Each house blends grapes from different micro-zones into its own cuvée: that blend is its signature.","Bubbles and acidity cut through anything fried: that's why it works with prawn toast and eggplant."],
+  pn:["prawntoast","crab","edamame","chicken","eggplant"],pnTxt:"Pre-dinner; entrées: prawn toast, swimmer crab, edamame. Chicken, fried eggplant."},
+ {c:"spk",n:"Louis Roederer Collection 247",p:"Louis Roederer",v:"NV",g:"54% Chardonnay, 35% Pinot Noir, 11% Pinot Meunier",r:"Champagne, France",gl:"Aromatic",$:"120ml $36",b:"",t:"Mineral driven, yellow fruit, toast, creamy mousse.",sweet:"",
+  one:"Roederer's Champagne: yellow fruit, toast, creamy bubbles. Made for oysters and caviar.",
+  why:["“Collection” is Roederer's non-vintage, numbered by edition: 247 is built on the 2022 harvest.","2022 was sunny and dry (2021 was wet and cool): riper, yellow fruit like mirabelle plum and pear.","With air, the time on lees comes out as chocolate, light spice, baked apple."],
+  pn:["oyster","sashimi","caviar"],pnTxt:"Raw seafood: oysters, sashimi, caviar."},
+ {c:"spk",n:"2009 House of Arras Grand Vintage",p:"House of Arras",v:"2009",g:"66% Chardonnay, 33% Pinot Noir",r:"Piper's River, Tasmania",gl:"Aromatic",$:"$47 glass · $280 bottle",b:"Full",t:"White flowers, crème brûlée, rich apple pie, hazelnut, lemon curd; sweeter on the palate, soft mousse.",sweet:"",
+  one:"A 17-year-old Tasmanian sparkling, 9 years on lees: brioche, crème brûlée, hazelnut.",
+  why:["9 years of tirage (aging on the lees, the dead yeast): that's what gives the fine bubbles and the creamy, toasty notes.","Only 10% new oak: the vanilla is a touch, the rest of the depth comes from the lees.","Extra Brut means very little added sugar: the “sweet” feeling comes from ripe fruit and age, not sugar."],
+  wm:"Méthode traditionnelle · Extra Brut · 9-year tirage · 10% new oak.",
+  pn:["cesnacks","grouper","fish","chicken","friedrice"],pnTxt:"Much of the menu: Chef's Exp. snacks, grilled seafood, chicken, fried rice.",
+  flag:[["Price says “$47 glass” with no size.","Arras Grand Vintage, $47 glass: what's the pour, 100, 120 or 150ml?"]]},
+
+ {c:"wht",n:"Dönnhoff Riesling ‘Oberhäuser Leistenberg’ Kabinett",p:"Dönnhoff",v:"2023",g:"Riesling (off-dry)",r:"Nahe, Germany",gl:"Aromatic",$:"100ml $21 · 150ml $31",b:"Light",t:"Elegant and vibrant, zesty, candied lime, fine powdery texture, long mineral finish.",sweet:"off",
+  one:"German Riesling, off-dry and light: candied lime, super fresh. The one for spicy food.",
+  why:["Kabinett is the lightest, earliest-picked level of German Prädikat wine: light body, a bit of sweetness, high acidity.","The Nahe is a small region in south-west Germany, named after its river, which shapes its microclimates.","A touch of sugar and low alcohol calm chilli heat, while high alcohol makes it burn more."],
+  ps:["chicken","kungpao","tofu"],psWhy:"Off-dry + spicy is a classic: the sweetness softens the chilli."},
+ {c:"wht",n:"CRFT ‘The K1 Vineyard’ Grüner Veltliner",p:"CRFT",v:"2025",g:"Grüner Veltliner",r:"Adelaide Hills, SA",gl:"Aromatic",$:"150ml $16",b:"Medium",t:"Clean and crisp, lime, tonic water, pepper, pink grapefruit.",sweet:"",
+  one:"Austria's grape grown in the Adelaide Hills: lime, white pepper, tonic water. Cheapest white on the list.",
+  why:["Grüner Veltliner is Austria's signature grape; the cool southern Adelaide Hills suit it.","Old-world style (pepper, tension) with Australian clarity and fruit.","That white-pepper, green character is why Grüner is the go-to wine for green vegetables."],
+  ps:["edamame","kohlrabi","greens"],psWhy:"Peppery, green-fruited Grüner matches green veg that make most wines taste bitter."},
+ {c:"wht",n:"Gross & Gross ‘Jakobi’ Sauvignon Blanc",p:"Gross & Gross",v:"2021",g:"Sauvignon Blanc",r:"Südsteiermark (South Styria), Austria",gl:"Aromatic",$:"150ml $26",b:"Medium",t:"Ripe yellow fruit, gooseberry, grapefruit, green pepper, wet stone.",sweet:"",
+  one:"Austrian Sauvignon from very steep slopes: riper and more mineral than a Marlborough Sav.",
+  why:["South Styria has some of the steepest vineyards in Europe: machines can barely work them, so it's done by hand.","Cool Alpine winds meet warm Adriatic air, with up to 20°C between day and night: ripe fruit, but it keeps its freshness.","Family winery since 1907; soils change site by site (slate, marl, limestone, volcanic)."],
+  ps:["kohlrabi","tuna","crab"],psWhy:"Herbal, green-pepper Sauvignon mirrors green apple, herbs and citrus dressings."},
+ {c:"wht",n:"Lethbridge ‘Portside’ Pecorino",p:"Lethbridge",v:"2024",g:"Pecorino",r:"Heathcote fruit, made at Lethbridge (Geelong), VIC",gl:"Aromatic",$:"150ml $18",b:"",t:"Yellow orchard fruits, dry hay, ripe lemon flesh.",sweet:"",
+  one:"Our own wine, made by the LK Hospo somm team: opulent but fresh, it goes with almost everything.",
+  why:["The group's somm team made it with Ray and the team at Lethbridge, from the Chalmers vineyard in Heathcote.","Pecorino is a grape from the central Italian coast that's well suited to central Victoria's dry seasons.","Aged in older barrels: richness without oak flavour. Minerality and acidity keep it balanced."],
+  pn:["chicken","grouper","karubi","pippies","oyster","prawntoast","fish"],pnTxt:"Chicken, grouper, karubi, XO pippies, entrées. Oysters and prawn crackers to start, grilled fish.",
+  flag:[["The title says 2026, the box says 2024.","Lethbridge Pecorino: is it the 2026 (title) or the 2024 (box)?"],["The region says Geelong, but the text says the fruit is from Heathcote.","Lethbridge Pecorino: at the table, do we say “Heathcote fruit, made in Geelong”?"]]},
+ {c:"wht",n:"Pare ‘Lansdowne’ Chardonnay",p:"Pare Wines",v:"2025",g:"Chardonnay",r:"Adelaide Hills, SA",gl:"Burgundy",$:"150ml $20",b:"Medium",t:"Chalk, white nectarine, lemon, grapefruit, flint.",sweet:"",
+  one:"Modern Australian Chardonnay, single vineyard: flinty, chalky, not buttery.",
+  why:["“Pare” means pared-back winemaking: the vineyard comes first, so every wine is named after its site.","Lansdowne has a very long ripening season, so the fruit ripens slowly.","Hand-picked, wild ferment in large Austrian oak: a big barrel gives structure without tasting of oak."],
+  wm:"Hand-picked · wild fermentation · large-format Austrian oak.",
+  pn:["fish","grouper","chicken"],pnTxt:"Grilled fish, entrées and mains; chicken."},
+ {c:"wht",n:"Samuel Billaud Chablis Village",p:"Samuel Billaud",v:"2024",g:"Chardonnay",r:"Chablis, Burgundy, France",gl:"Burgundy",$:"100ml $32 · 150ml $48",b:"Medium",t:"Green apple, saline, mineral, leesy, oyster shell.",sweet:"",
+  one:"Classic Chablis: green apple, salt, oyster shell. The oyster wine.",
+  why:["The Billaud family has made Chablis since 1815; Samuel is the sixth generation and now has his own label.","Kimmeridgian soil is an ancient seabed full of fossil oysters: that's where the “oyster shell” and the saltiness come from.","Minimal intervention: the acidity and the minerality do the talking."],
+  pn:["oyster","tuna","prawntoast","sashimi","fish","grouper"],pnTxt:"Oysters, tuna tartare, prawn toast, sashimi platter, grilled fish."},
+ {c:"wht",n:"Buisson-Charles ‘Vieilles Vignes’ Meursault",p:"Domaine Buisson-Charles",v:"2022",g:"Chardonnay",r:"Côte de Beaune, Burgundy, France",gl:"Burgundy",$:"150ml $116",b:"Medium",t:"Hazelnut, ripe pear, lemon curd; rounded mid-palate, elegant mineral finish.",sweet:"",
+  one:"Old-vine Meursault: hazelnut, pear, lemon curd. The most expensive glass on the list.",
+  why:["The winemaker, Patrick Essa, picks later than his neighbours: more time on the vine = more complexity. Meursault's soil keeps the acidity up anyway.","Whole bunches, long gentle pressing, then 18 months in barrel (10–15% new): that's where the hazelnut comes from.","“Vieilles vignes” = old vines: fewer grapes, more concentrated."],
+  wm:"Late harvest · whole-bunch pressing · 18 months oak, 10–15% new · a few months in tank before bottling.",
+  pn:["scallop","chicken","prawntoast"],pnTxt:"Scallops, chicken, prawn toast."},
+ {c:"wht",n:"Valter Mattoni ‘Trebbien’",p:"Valter Mattoni",v:"2021",g:"Trebbiano",r:"Marche, Italy",gl:"Burgundy",$:"100ml $25 · 150ml $37",b:"Medium",t:"Aromatic, nutty, herbaceous, yellow flowers, exotic fruit, savoury finish.",sweet:"",
+  one:"Trebbiano like you've never had it: chamomile, nuts, exotic fruit, very savoury.",
+  why:["Trebbiano is usually a neutral, simple grape: here it's made into something intense.","12 months in small oak barrels: richness and texture.","Marche is central Italy on the Adriatic side, known for Verdicchio, Trebbiano and Montepulciano."],
+  ps:["grouper","eggplant","friedrice"],psWhy:"Nutty, savoury and textured: it stands up to laksa paste and umami glazes."},
+ {c:"wht",n:"Pepe Mendoza Casa Agrícola Bianco",p:"Pepe Mendoza (Casa Agrícola)",v:"2024",g:"Macabeo 33%, Merseguera 33%, Viognier 33%, Moscatel de Alejandría 1%",r:"D.O. Alicante, Spain",gl:"Burgundy",$:"100ml $20 · 150ml $30 · bottle $150",b:"Full",t:"Stone fruit, cliff scrub, dry herbs, crisp acidity, Mediterranean summer, sea spray.",sweet:"",farm:"Organic, native varieties (as the notes say).",
+  one:"For the guest who wants a Spanish white: mineral, fresh, full-bodied and savoury.",
+  why:["Pepe Mendoza is one of the leaders of Spain's new generation: after decades at the family estate, he started his own project.","Native grapes of Alicante that rarely leave local cellars.","Hot, dry, high-altitude vineyards; no oak at all: the fruit and the herbs come from the place, not the barrel."],
+  wm:"No oak · hands-off winemaking · organic.",
+  pn:["chicken","sashimi","tuna","veg","crab","kohlrabi","greens"],pnTxt:"Chicken, sashimi/tuna, vegetarian menu, crab, fresh salads, grilled greens."},
+ {c:"wht",n:"Place of Changing Winds ‘Harcourt’ Marsanne/Roussanne",p:"Place of Changing Winds (POCW)",v:"2023",g:"Marsanne, Roussanne",r:"Harcourt, Bendigo, VIC",gl:"Burgundy",$:"100ml $20 · 150ml $32 · bottle $150",b:"Full",t:"Ripe nectarine/white peach, tropical notes, fresh herbs, great minerality. Rich and textural.",sweet:"",vegan:"nofine",
+  one:"Rhône grapes from Victoria, rich and textured: the opposite of the usual light Marsanne.",
+  why:["Granite, sandy soils and a mild climate: one of Australia's best places for Rhône varieties.","Picked fully ripe; fermented in old barrels, a concrete egg and a glass globe; natural malolactic; no fining, no filtration.","Many Australian Marsannes are picked early and filtered (“pinot gris style”): this is the opposite, power with freshness."],
+  wm:"Full ripeness · old large barrels, concrete egg, glass globe · on lees · natural malo · unfined, unfiltered.",
+  pn:["chawanmushi","grouper","chicken","kohlrabi","veg"],pnTxt:"CE chawanmushi, grouper, chicken, kohlrabi salad, vegetarian menu."},
+ {c:"wht",n:"Ngeringa ‘Iluma’ Viognier",p:"Ngeringa",v:"2025",g:"Viognier",r:"Adelaide Hills, SA",gl:"Burgundy",$:"100ml $26 · 150ml $39",b:"Full",t:"Peach, apricot, jasmine, rose water, honey, beeswax, cedar.",sweet:"",farm:"Certified biodynamic, no chemicals for 26 years (as the notes say).",
+  one:"Aromatic Viognier: peach, apricot, jasmine. Full but elegant, and biodynamic.",
+  why:["The Iluma vineyard is at 420 m on Mount Barker Summit, on schist and ironstone over clay.","Certified biodynamic, no chemicals used for 26 years.","Lots of aroma, but the palate is dry and savoury: phenolics + acidity give depth."],
+  ps:["duck","grouper","friedrice"],psWhy:"Rich, aromatic Viognier loves coconut, gentle spice and rich rice dishes."},
+
+ {c:"ros",n:"Alkina ‘Kin’ Rosé",p:"Alkina",v:"2024",g:"Grenache",r:"Barossa, SA",gl:"Aromatic",$:"150ml $19",b:"Light",t:"Bright and perfumed, red berries, watermelon, dry finish. Vibrant and refreshing.",sweet:"",farm:"Certified organic and biodynamic (Southern Cross), as the notes say.",
+  one:"Dry Barossa rosé: watermelon, red berries, thirst-quenching.",
+  why:["70% from Block 25 (clay over schist), 30% from Block 18 (clay).","Certified organic and biodynamic.","Dry and juicy with a chalky texture: the notes say it's for lighter dishes."],
+  ps:["sashimi","tuna","crab","edamame"],psWhy:"The notes only say “lighter dishes”: light, dry, red-berry rosé with raw and fresh."},
+ {c:"ros",n:"Clos Cibonne ‘Cuvée Prestige Caroline’",p:"Clos Cibonne",v:"2021",g:"80% Tibouren, 10% Grenache, 10% Syrah",r:"Le Pradet, Côtes de Provence, France",gl:"Burgundy",$:"100ml $39 · 150ml $58",b:"Full",t:"Darker and well structured, slightly oxidative, herbaceous, orange peel, baking spices. Savoury finish.",sweet:"",
+  one:"Not a pool rosé: aged, savoury, orange peel and spice. It drinks like a white Burgundy.",
+  why:["One of only 18 Cru Classé estates of Provence, and the most southern: vineyards 800 m from the sea.","Tibouren is a rare Provençal grape; vines over 60 years old.","Fermented in steel, then aged in 300L barrels (a third new): that's why it's darker and slightly oxidative."],
+  ps:["chicken","grouper","duck"],psWhy:"Structured and savoury: it can handle richer dishes than a normal rosé."},
+
+ {c:"ora",n:"Pierluigi Zampaglione ‘Don Chisciotte’ Fiano",p:"Pierluigi Zampaglione",v:"2022",g:"Fiano",r:"Alta Irpinia, Campania, Italy",gl:"Aromatic",$:"75ml $14 · 150ml $28",b:"Medium",t:"Golden colour, ripe apricot, almond skin, dried herbs, chamomile, waxy, salty, honeyed but dry, tannic grip, long smoky finish.",sweet:"",farm:"Organic (as the notes say).",
+  one:"Wild orange wine from 900 m in Campania: apricot, almond, salty, with grip.",
+  why:["Orange wine = white grapes left on their skins like a red: colour, tannin, grip.","Just 2 hectares of old Fiano vines on volcanic soil at 900 m, farmed organically, tiny yields.","Named after Don Quixote: the producer is a stubborn visionary, and this isn't commercial Fiano."],
+  ps:["pippies","eggplant","kungpao","karubi"],psWhy:"Skin-contact grip and saltiness are made for umami, XO and spice."},
+
+ {c:"red",n:"Clarence House Pinot Noir",p:"Clarence House",v:"2024",g:"Pinot Noir",r:"Coal River Valley, TAS",gl:"Burgundy",$:"150ml $21",b:"Medium",t:"Dark and red berries, dried flowers, ripe and concentrated, spicy and long on the finish.",sweet:"",
+  one:"Tasmanian Pinot: dark and red berries, flowers, spice. Great value.",
+  why:["The house dates from 1830; vines first planted in 1998 on the north-east slopes.","Jurassic dolerite and basalt soils, low rainfall.","Wild ferment with some whole bunches (for perfume and structure); new and old French oak."],
+  ps:["duck","karubi","chicken"],psWhy:WHY_LIGHT},
+ {c:"red",n:"By Farr ‘Farrside’ Pinot Noir",p:"By Farr",v:"2024",g:"Pinot Noir",r:"Geelong, VIC",gl:"Burgundy",$:"100ml $42 · 150ml $62",b:"Medium",t:"Lifted and savoury, dark cherries, black plum, earthy, baking spices, mineral edge.",sweet:"",
+  one:"One of Australia's top single-vineyard Pinots: dark cherry, spice, more muscle this year.",
+  why:["Vines planted in 2001 on the Farr estate.","2024 was warmer than 2023: fuller, more powerful, with denser tannins.","Limestone and volcanic soils give the mineral edge."],
+  ps:["duck","karubi","wagyu"],psWhy:"The fullest Pinot on the list: it can handle the leaner wagyu cuts and the karubi."},
+ {c:"red",n:"Lucien Muzard Bourgogne Rouge",p:"Lucien Muzard",v:"2024",g:"Pinot Noir",r:"Burgundy, France",gl:"Burgundy",$:"150ml $36",b:"Medium",t:"Red cherry, raspberry, fresh herbs, spices, violet, forest floor.",sweet:"",
+  one:"Proper red Burgundy: red cherry, violet, forest floor.",
+  why:["The family traces back to 1645; brothers Claude and Hervé have bottled at the domaine since 1995 (before that they sold to négociants).","Fruit from Maranges, Santenay and the Hautes Côtes.","30% aged in tank, the rest in barrel (15% new): fresh fruit first, oak in the background."],
+  ps:["duck","chicken","tuna"],psWhy:WHY_LIGHT},
+ {c:"red",n:"Domaine de Vernus Beaujolais",p:"Domaine de Vernus",v:"2022",g:"Gamay",r:"Beaujolais, France",gl:"Burgundy",$:"150ml $28",b:"Medium",t:"Sour cherries, strawberries, earthy, subtle spices, violet, mineral driven, bright acidity.",sweet:"",
+  one:"Gamay from Beaujolais: sour cherry, strawberry, violet. Fresh and easy.",
+  why:["A young domaine (2019) in Régnié-Durette, over 12 hectares of carefully selected plots.","Modern temperature-controlled steel vats keep the fruit fresh.","At least 10 months in Burgundy barrels: softer, more balanced."],
+  ps:["duck","chicken","karubi"],psWhy:WHY_LIGHT,
+  flag:[["The title says Beaujolais Villages, the cuvée says Fleurie, the bottle in the photo says Morgon: three different appellations.","Domaine de Vernus: are we pouring the Beaujolais Villages, the Fleurie or the Morgon (the photo)?"]]},
+ {c:"red",n:"Jérôme Arnoux ‘Subtil A’ Poulsard",p:"Jérôme Arnoux",v:"2022",g:"Poulsard",r:"Arbois, Jura, France",gl:"Burgundy",$:"100ml $24 · 150ml $35",b:"Medium",t:"Bright, tart cherries, red berries, chalky.",sweet:"",farm:"No pesticides, minimal organic inputs (as the notes say).",
+  one:"Pale, delicate red from the Jura: tart cherry, chalky. You can even drink it with fish.",
+  why:["The Jura is a small, cool region between Burgundy and Switzerland.","Poulsard is a pale, delicate local grape; low yields (45 hl/ha) for finesse.","Triassic clay soils facing full south; no pesticides."],
+  ps:["tuna","duck","chicken"],psWhy:"Pale and almost tannin-free: one of the few reds that works with raw fish."},
+ {c:"red",n:"Barbacàn ‘Alpi Retiche’ Rosso",p:"Barbacàn",v:"2022",g:"Nebbiolo (Chiavennasca) blend with Rossola, Rossolino Rosa, Brugnola, Negrera",r:"Valtellina, Lombardy, Italy",gl:"Burgundy",$:"100ml $23 · 150ml $34",b:"Light",t:"Alpine Nebbiolo: light, bright, fresh cherry, blackberry, granite, earthy.",sweet:"",farm:"Organic and natural winemaking (as the notes say).",
+  one:"Alpine Nebbiolo: light and fresh, nothing like a heavy Barolo.",
+  why:["Valtellina is in the Alps in Lombardy; Nebbiolo is called Chiavennasca there.","Blended with rare local grapes (Rossola, Brugnola, Negrera…).","Mountain vineyards and granite: lighter body, high freshness."],
+  ps:["karubi","duck","eggplant"],psWhy:WHY_LIGHT},
+ {c:"red",n:"Saffron ‘Gramophone’ Malbec",p:"Saffron (Mark Falletta)",v:"2025",g:"Malbec? (the notes say Cabernet Franc)",r:"McLaren Vale, SA",gl:"Aromatic",$:"150ml $17",b:"Medium",t:"Dark cherries, rosemary, violet, mulberry.",sweet:"",
+  one:"Cheapest red on the list: dark cherry, violet, rosemary.",
+  why:["McLaren Vale, South Australia.","Served in the aromatic glass: it's about perfume more than power.","⚠ The story in the notes is about Brad Hickey (“Brash” Higgins), not Saffron: check before you tell it."],
+  ps:["karubi","chicken","wagyu"],psWhy:"Medium body and soft: an easy red for the karubi and the chicken.",
+  flag:[["The name says Malbec, but the grape says Cabernet Franc.","Gramophone: is it Malbec or Cabernet Franc?"],["The producer says Saffron / Mark Falletta, but the story is about Brad Hickey (Brash Higgins), and the map shows Victoria (McLaren Vale is in SA).","Gramophone: who makes it, and which story do we tell?"]]},
+ {c:"red",n:"Domaine de la Chevalerie ‘Chevalerie’ Bourgueil",p:"Domaine de la Chevalerie",v:"2018",g:"Cabernet Franc",r:"Bourgueil, Loire Valley, France",gl:"Bordeaux",$:"100ml $33 · 150ml $49",b:"Medium",t:"Ripe and lush strawberry, cherry, violet, bright acid, earthy.",sweet:"",
+  one:"Loire Cabernet Franc with some age: strawberry, violet, earth.",
+  why:["The Caslot family has owned it for 14 generations; today Stéphanie and Emmanuel run it.","The parcel was first planted in 1922; the vines average 50–55 years.","Clay over limestone gives freshness: bright acid, not heavy."],
+  ps:["wagyu","karubi","eggplant"],psWhy:"Herbal and fresh, with medium tannin: good with the leaner wagyu cuts."},
+ {c:"red",n:"Cantina Calcagno Etna Rosso",p:"Cantina Calcagno",v:"2022",g:"Nerello Mascalese, Nerello Cappuccio",r:"Etna (north slope), Sicily, Italy",gl:"Burgundy",$:"150ml $25",b:"Medium",t:"Ripe red and blue fruits, hint of sage, soft texture, round, vibrant acidity.",sweet:"",
+  one:"Red from the volcano: red fruit, sage, lava-stone minerality.",
+  why:["North slope of Etna, near Passopisciaro: high-altitude vineyards on lava soils.","Etna Rosso is often compared to fine Burgundy: light to medium body, lots of character.","Volcanic soil = that “smoky”, stony minerality."],
+  ps:["karubi","duck","wagyu"],psWhy:WHY_LIGHT},
+ {c:"red",n:"S.C. Pannell ‘Clarendon-Smart’ Grenache",p:"S.C. Pannell",v:"2021",g:"Grenache",r:"Clarendon, McLaren Vale, SA",gl:"Burgundy",$:"100ml $27 · 150ml $40",b:"Medium",t:"Rich blueberry, violet, cranberry, fleshy core, plush fruit, blood orange, elegant tannins.",sweet:"",
+  one:"Old-vine McLaren Vale Grenache: blueberry, violet, blood orange, elegant.",
+  why:["67-year-old bush vines planted by Bernie Smart, at 230 m in high Clarendon.","Soils are 750 million years old (siltstone): depth and energy.","The sea nearby cools McLaren Vale, so many different microclimates."],
+  ps:["karubi","duck","wagyu"],psWhy:"Plush fruit with fine tannin: great with the karubi's sweet glaze."},
+ {c:"red",n:"Caparsa ‘Caparsino’ Chianti Classico",p:"Az. Agricola Caparsa",v:"2017",g:"Sangiovese",r:"Radda in Chianti, Tuscany, Italy",gl:"Bordeaux",$:"100ml $33 · 150ml $50",b:"Medium",t:"Dark fruit, cedar, tobacco, leather, bright acid, earthy, stony minerality.",sweet:"",
+  one:"Chianti with nine years of age: dark fruit, cedar, tobacco, leather.",
+  why:["Caparsa's most famous wine, first made in 1982.","2017 was very hot: darker fruit, but grapes picked from the shadiest spots kept the freshness.","Around 8 months in oak; already aged, so the leather and tobacco are there."],
+  ps:["wagyu","karubi"],psWhy:"Sangiovese acidity + tannin cut through the wagyu fat."},
+ {c:"red",n:"Terrazas ‘Grand Malbec’",p:"Terrazas",v:"2021",g:"Malbec",r:"Mendoza, Argentina",gl:"Burgundy",$:"75ml $31 · 150ml $46",b:"Full",t:"Sweet blackcurrant, blueberry, violet, herbs, fleshy core, plush fruit, silky tannins.",sweet:"",farm:"Regenerative vineyards (as the notes say).",
+  one:"Argentinian Malbec from the foot of the Andes: blackcurrant, blueberry, silky.",
+  why:["12 Malbec plots from three regenerative vineyards in Luján de Cuyo and the Uco Valley.","Gravity-fed (no pumps): gentler on the fruit.","12 months in new oak, then oak vats and second-use barrels to keep it fresh."],
+  ps:["wagyu","karubi"],psWhy:WHY_FULL},
+ {c:"red",n:"Paralian ‘Springs Hill’ Shiraz",p:"Paralian",v:"2025",g:"Shiraz",r:"Blewitt Springs, McLaren Vale, SA",gl:"Bordeaux",$:"150ml $22",b:"Full",t:"Blue and black fruits, black pepper, peat, graphite.",sweet:"",farm:"Sustainable Winegrowing Australia certified vineyard (as the notes say).",
+  one:"Single-vineyard Shiraz: black fruit, black pepper, graphite. Full-bodied, good price.",
+  why:["Springs Hill vineyard in Blewitt Springs, grown by the Whaite family.","Two dry-grown plantings (1975 and 1998) on sand: sand gives perfume and fine tannins.","Certified sustainable."],
+  ps:["wagyu","karubi"],psWhy:WHY_FULL},
+ {c:"red",n:"Domaine des Creisses ‘Les Creisses’",p:"Domaine des Creisses",v:"2023",g:"Syrah, Grenache, Cabernet",r:"Languedoc-Roussillon, France",gl:"Bordeaux",$:"100ml $28 · 150ml $43",b:"Full",t:"Ripe black fruits, powerful and complex, touch of mint, cocoa, round and fresh tannins.",sweet:"",
+  one:"Big Mediterranean red: black fruit, mint, cocoa.",
+  why:["Languedoc-Roussillon is the largest wine region in France, along the Mediterranean.","The family has made wine there for over 110 years; Philippe Chesnelong runs it.","Syrah for spice, Grenache for fruit, Cabernet for structure."],
+  ps:["wagyu","karubi"],psWhy:WHY_FULL},
+
+ {c:"swt",n:"Pressing Matters ‘R139’ Riesling",p:"Pressing Matters",v:"2022",g:"Riesling",r:"Coal River Valley, TAS",gl:"Sake glass",$:"75ml $21",b:"",t:"Lemon curd, honeysuckle, mandarin, orange blossom; fresh and bright, beautiful fruit/acid balance.",sweet:"sweet",sugar:"R139 = 139 g/L of residual sugar (Pressing Matters names its Rieslings by sugar level).",
+  one:"Sweet Tasmanian Riesling: lemon curd and mandarin, but fresh thanks to the acidity.",
+  why:["The name is the sugar: R139 means 139 grams of residual sugar per litre.","Founded in 2002 by Greg and Michelle Melick; first vintage 2006.","Cool Tasmanian climate = high acidity, so the sugar never feels heavy."],
+  ps:["namelaka","osmanthus","mochi"],psWhy:"The wine has to be at least as sweet as the dessert; its citrus loves calamansi and apricot."},
+ {c:"swt",n:"Domaine Pichot ‘Les Larmes de Bacchus’ Vouvray",p:"Domaine Pichot",v:"2011",g:"Chenin Blanc",r:"Vouvray, Loire Valley, France",gl:"Sake glass",$:"75ml $35",b:"",t:"Dried apricot, candied citrus, marmalade, caramel, spices; bright acidity.",sweet:"sweet",sugar:"298 g/L of residual sugar (the notes).",
+  one:"A rarity: only 800 bottles, 298 g of sugar per litre, but acidity holds it up.",
+  why:["Made only in the best years, from 1 hectare of 60+ year-old vines in Le Marigny: 1–3 barrels.","298 g/L of sugar, hidden by Chenin's huge acidity.","It can age for 50+ years; La Revue du Vin de France rated it among the top Vouvrays of 2011."],
+  ps:["osmanthus","namelaka","bento"],psWhy:"Dried apricot + apricot mousse: the same flavour on both sides."},
+ {c:"swt",n:"Kracher Trockenbeerenauslese",p:"Weinlaubenhof Alois Kracher",v:"2015",g:"Welschriesling",r:"Burgenland, Austria",gl:"Sake glass",$:"75ml $55",b:"",t:"Yellow tropical fruits, dried plum, botrytis savouriness, balanced by vibrant acidity.",sweet:"sweet",
+  one:"Noble-rot sweet wine from Kracher, Austria's master: tropical fruit, dried plum.",
+  why:["TBA (Trockenbeerenauslese) = made from grapes shrivelled by noble rot (Botrytis): very concentrated, very sweet.","“Zwischen den Seen” = between the lakes: fog and humidity, ideal for noble rot.","Botrytis adds a savoury note that stops it being just sugar."],
+  ps:["mochi","osmanthus","bento"],psWhy:"Tropical fruit and acidity with fruity, creamy desserts."},
+
+ {c:"frt",n:"Rockford ‘P.S. Marion’ Tawny",p:"Rockford",v:"NV",g:"Red blend",r:"Barossa Valley, SA",gl:"Sake glass",$:"75ml $17",b:"",t:"Dried/caramelised dark fruits, baking spices.",sweet:"sweet",
+  one:"Barossa tawny, average age over 15 years: caramelised fruit and spice.",
+  why:["Aged for years in small, seasoned oak casks: the flavours concentrate slowly.","The final blend has an average age of more than 15 years.","You can see the casks above your head at Rockford's cellar door."],
+  ps:["choc"],psWhy:"Caramel and dried fruit with dark chocolate."},
+ {c:"frt",n:"Henriques & Henriques 15 Year Old Sercial Madeira",p:"Henriques & Henriques",v:"NV (15 years)",g:"Sercial",r:"Madeira, Portugal",gl:"Sake glass",$:"75ml $33",b:"",t:"Driest style of Madeira: Christmas pudding, baked walnut, cooked orange.",sweet:"",sugar:"The driest style of Madeira (the notes), with high acidity.",
+  one:"The driest Madeira: walnut, cooked orange, high acidity. Also great as a digestif.",
+  why:["Madeira is made by heating and aging the wine: it lasts for decades, even after opening.","Sercial is the driest style, with high acidity and nutty flavours.","Henriques & Henriques: over 160 years on the island."],
+  ps:["choc"],psWhy:"Nutty, orange-peel Madeira with dark chocolate and cherry."}
+];
+WINES.forEach((w,i)=>w.id="w"+i);
+const WINE_GENERAL=[["All BTG wines","Which BTG wines are vegan (no egg white, milk or fish fining)? The notes only say POCW is unfined."],
+ ["All BTG wines","Most whites, the rosés, the orange and all the reds have no food pairing in the notes. Are the “Claude's pick” pairings in the app OK to use?"]];
+let wcat="all",wf=new Set(),wq="",wdish="",wsort="list";
+try{const s=JSON.parse(localStorage.getItem("ydw")||"{}");if(s.wcat)wcat=s.wcat;if(s.wf)wf=new Set(s.wf);if(s.wdish)wdish=s.wdish;if(s.wsort)wsort=s.wsort}catch(e){}
+function saveW(){try{localStorage.setItem("ydw",JSON.stringify({wcat,wf:[...wf],wdish,wsort}))}catch(e){}}
+const WF=[["dry","Dry only"],["light","Light body"],["full","Full body"],["vegan","Vegan"],["organic","Organic / biodynamic"],["noalc","No alcohol"]];
+const price150=w=>{const m=w.$.match(/150ml \$(\d+)/)||w.$.match(/\$(\d+)/);return m?+m[1]:999};
+const SWEET={off:["OFF-DRY","s-mod"],sweet:["SWEET","s-ask"]};
+function wineFlags(){return WINES.flatMap(w=>(w.flag||[]).map(f=>({w,issue:f[0],q:f[1]})))}
+function winesFor(name){const n=[],s=[];WINES.forEach(w=>{if((w.pn||[]).some(k=>PK[k][1].test(name)))n.push(w);else if((w.ps||[]).some(k=>PK[k][1].test(name)))s.push(w)});return {n,s}}
+function wineChip(w){return `<button type="button" class="wchip" data-wine="${w.id}">${esc(w.n.replace(/ ‘.*$/,"").replace(/^\d{4} /,""))} <small>${esc(w.$.split(" · ").pop())}</small></button>`}
+function menuWineHTML(name){const {n,s}=winesFor(name);if(!n.length&&!s.length)return "";
+  return `<div class="wpair"><b>🍷 By the glass</b>${n.length?`<div class="wrow"><span class="sub">In the wine notes</span><div class="chips">${n.map(wineChip).join("")}</div></div>`:""}${s.length?`<div class="wrow"><span class="sub">Claude's pick · not in the notes</span><div class="chips">${s.map(wineChip).join("")}</div></div>`:""}</div>`}
+function pours(w){return w.$.split(" · ").map(x=>{let m=x.match(/^(\d+ml)\s+\$(\d+)/);if(m)return [m[1],"$"+m[2]];m=x.match(/^\$(\d+)\s+glass/);if(m)return ["Glass","$"+m[1],"ml not in the notes"];m=x.match(/bottle\s+\$(\d+)|\$(\d+)\s+bottle/);if(m)return ["Bottle","$"+(m[1]||m[2])];return [x,""]})}
+function wineCard(w){
+  const sw=SWEET[w.sweet];
+  const badges=[w.b?`<span class="pill s-prob">${w.b.toUpperCase()}</span>`:"",sw?`<span class="pill ${sw[1]}">${sw[0]}</span>`:"",w.farm?`<span class="pill s-ok">🌱</span>`:""].join("");
+  const pair=k=>`<span class="pk">${esc(PK[k][0])}</span>`;
+  const P=pours(w);
+  const glassTxt=/glass/i.test(w.gl)?w.gl:w.gl+" glass";
+  let h=`<details class="dish wine" id="wine-${w.id}"><summary><div class="dn"><div class="wtop"><span class="wglass">🍷 ${esc(glassTxt)}</span><span class="wpour">${P.map(x=>`<span><i>${esc(x[0])}</i> <b>${esc(x[1])}</b></span>`).join("")}</span></div><b>${esc(w.n)}</b> <span class="orig">${esc(w.v)}</span><div class="why1">${esc(w.g)} · ${esc(w.r)}</div><div class="wmeta">${badges}</div></div><span class="chev">›</span></summary><div class="body">`;
+  h+=`<div class="wbox"><div class="wbt">The glass</div><div class="wbg"><div class="wtile big"><i>Glassware</i><b>${esc(glassTxt)}</b></div>${P.map(x=>`<div class="wtile"><i>${esc(x[0])}</i><b>${esc(x[1])}</b>${x[2]?`<small>${esc(x[2])}</small>`:""}</div>`).join("")}</div></div>`;
+  h+=`<div class="wsec"><span class="sub">What it is</span><div class="wone">${esc(w.one)}</div><div class="hint">${esc(w.t)}${w.b?` · ${esc(w.b)} body`:""}</div><div class="hint">${esc(w.p)} · ${esc(w.g)} · ${esc(w.r)}${w.wm?` · ${esc(w.wm)}`:""}</div></div>`;
+  if(w.pn)h+=`<div class="wsec"><span class="sub">Goes with · from the notes</span><div class="pks">${w.pn.map(pair).join("")}</div><div class="hint">${esc(w.pnTxt)}</div></div>`;
+  if(w.ps)h+=`<div class="wsec"><span class="sub">Goes with · Claude's pick, not in the notes</span><div class="pks dash">${w.ps.map(pair).join("")}</div><div class="hint">Why: ${esc(w.psWhy)}</div></div>`;
+  if(w.why&&w.why.length)h+=`<div class="wsec wcur"><span class="sub">💡 Did you know</span><div>${esc(w.why[0])}</div>${w.why.length>1?`<details class="wmore"><summary>More</summary><ul class="wwhy">${w.why.slice(1).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>`:""}</div>`;
+  const vg=w.vegan==="nofine"?"Vegan: yes, no fining (the notes).":"Vegan: not in the notes, ask the somm.";
+  const sug=w.sweet==="sweet"?"Sweet":w.sweet==="off"?"Off-dry":w.sweet==="unk"?"Sugar: check the label":"Dry";
+  h+=`<div class="hint wdl">${esc(sug)} · ${esc(vg)}${w.farm?` · 🌱 ${esc(w.farm)}`:""}</div>`;
+  return h+`</div></details>`;
+}
+function renderWine(){
+  const out=document.getElementById("outW");
+  document.querySelectorAll("#wcats button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===wcat));
+  document.querySelectorAll("#wfs button").forEach(b=>b.setAttribute("aria-pressed",wf.has(b.dataset.f)));
+  document.querySelectorAll("#wsort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s===wsort));
+  const sel2=document.getElementById("wdish");if(sel2.value!==wdish)sel2.value=wdish;
+  if(wf.has("noalc")){out.innerHTML=`<div class="warn"><b>No alcohol = no wine.</b> Every wine on the list contains alcohol, fortified and sweet ones included. Offer a non-alcoholic drink instead. Pregnant: no alcohol. Halal: no alcohol.</div>`;return}
+  const qq=wq.trim().toLowerCase();
+  let L=WINES.filter(w=>{
+    if(wcat!=="all"&&w.c!==wcat)return false;
+    if(wf.has("dry")&&(w.sweet==="off"||w.sweet==="sweet"||w.c==="frt"))return false;
+    if(wf.has("light")&&w.b!=="Light")return false;
+    if(wf.has("full")&&w.b!=="Full")return false;
+    if(wf.has("vegan")&&w.vegan!=="nofine")return false;
+    if(wf.has("organic")&&!w.farm)return false;
+    if(wdish&&![...(w.pn||[]),...(w.ps||[])].includes(wdish))return false;
+    if(qq&&![w.n,w.p,w.g,w.r,w.t,w.one,w.why.join(" ")].join(" ").toLowerCase().includes(qq))return false;
+    return true});
+  if(wdish)L.sort((a,b)=>((a.pn||[]).includes(wdish)?0:1)-((b.pn||[]).includes(wdish)?0:1));
+  if(wsort==="price")L=[...L].sort((a,b)=>price150(a)-price150(b));
+  let h="";
+  if(wf.has("vegan"))h+=`<div class="hint">Only POCW says “no fining”. For the other ${WINES.length-1}, the notes don't say: ask the somm.</div>`;
+  if(wdish)h+=`<div class="hint">Wines for <b>${esc(PK[wdish][0])}</b>: the ones in the wine notes first, then Claude's picks (dashed).</div>`;
+  if(!L.length){out.innerHTML=h+`<div class="empty">No wine matches. Remove a filter.</div>`;return}
+  if(wsort==="price"){h+=`<section class="group"><div class="gsum"><div class="gt"><b>Cheapest first</b><small>By the 150ml price (or the only glass price)</small></div><span class="gn">${L.length}</span></div>${L.map(wineCard).join("")}</section>`}
+  else WCAT.forEach(([c,l])=>{const g=L.filter(w=>w.c===c);if(!g.length)return;
+    h+=`<section class="group"><div class="gsum"><div class="gt"><b>${l}</b></div><span class="gn">${g.length}</span></div>${g.map(wineCard).join("")}</section>`});
+  out.innerHTML=h;
+}
+function renderWineCheck(){
+  const F=wineFlags();
+  return `<details class="block wcheck"><summary class="needsum"><span class="num">!</span><b>Notes check: ${F.length} contradictions</b><span class="chev">›</span></summary><div class="needin">${F.map(f=>`<div class="wflag"><b>${esc(f.w.n)}</b><span>${esc(f.issue)}</span></div>`).join("")}<div class="hint">These questions are on the Chef list (Wine section). Typos fixed in the app: Grüner, Jakobi, Südsteiermark, Côte de Beaune, Viognier, Marsanne/Roussanne, Pinot Noir, S.C. Pannell, Pressing Matters, chawanmushi.</div></div></details>`;
+}
+
+/* ---------- wine wiring ---------- */
+
+[["all","All"],...WCAT].forEach(([c,l])=>{const b=document.createElement("button");b.type="button";b.className="chip sm";b.dataset.c=c;b.textContent=l;b.onclick=()=>{wcat=c;saveW();renderWine()};document.getElementById("wcats").appendChild(b)});
+WF.forEach(([f,l])=>{const b=document.createElement("button");b.type="button";b.className="chip sm";b.dataset.f=f;b.textContent=l;b.onclick=()=>{wf.has(f)?wf.delete(f):wf.add(f);if(f==="light")wf.delete("full");if(f==="full")wf.delete("light");saveW();renderWine()};document.getElementById("wfs").appendChild(b)});
+{const used=new Set(WINES.flatMap(w=>[...(w.pn||[]),...(w.ps||[])]));const ws=document.getElementById("wdish");
+ Object.entries(PK).filter(([k])=>used.has(k)).sort((a,b)=>a[1][0].localeCompare(b[1][0])).forEach(([k,[l]])=>{const o=document.createElement("option");o.value=k;o.textContent=l;ws.appendChild(o)});
+ ws.onchange=()=>{wdish=ws.value;saveW();renderWine()}}
+document.querySelectorAll("#wsort button").forEach(b=>b.onclick=()=>{wsort=b.dataset.s;saveW();renderWine()});
+document.getElementById("wq").addEventListener("input",e=>{wq=e.target.value;renderWine()});
+document.getElementById("wclear").onclick=()=>{wcat="all";wf.clear();wdish="";wq="";wsort="list";document.getElementById("wq").value="";saveW();renderWine()};
+document.addEventListener("click",e=>{const c=e.target.closest(".wchip[data-wine]");if(!c)return;
+  wcat="all";wf.clear();wdish="";wq="";wsort="list";document.getElementById("wq").value="";saveW();tab="wine";render();
+  const d=document.getElementById("wine-"+c.dataset.wine);if(d){d.open=true;d.scrollIntoView({block:"start"});d.classList.remove("flash");void d.offsetWidth;d.classList.add("flash")}});
 
 /* ---------- wiring ---------- */
 [[DIET,document.getElementById("chips")],[DIET2,document.getElementById("chips2")]].forEach(([list,el])=>list.forEach(([k,l])=>{const b=document.createElement("button");b.type="button";b.className="chip";b.id="c-"+k;b.textContent=l;b.onclick=()=>{sel.has(k)?sel.delete(k):sel.add(k);render()};el.appendChild(b)}));
 QUICK.forEach(w=>{const b=document.createElement("button");b.type="button";b.className="chip sm";b.textContent=w;b.onclick=()=>{if(!tags.includes(w))tags.push(w);render()};document.getElementById("quick").appendChild(b)});
 document.getElementById("reset").onclick=()=>{sel.clear();render()};
 document.querySelectorAll("#seg button").forEach(b=>b.onclick=()=>{menu=b.dataset.m;render()});
-["menu","diet","ing","chef"].forEach(t=>document.getElementById("t-"+t).onclick=()=>{tab=t;render();window.scrollTo({top:0})});
+["menu","diet","ing","wine","chef"].forEach(t=>document.getElementById("t-"+t).onclick=()=>{tab=t;render();window.scrollTo({top:0})});
 document.getElementById("q").addEventListener("input",e=>{q=e.target.value;render()});
 document.getElementById("iform").addEventListener("submit",e=>{e.preventDefault();const v=q.trim().toLowerCase();if(v.length>=2&&!tags.includes(v))tags.push(v);q="";document.getElementById("q").value="";render();document.getElementById("q").focus()});
 document.getElementById("iclear").onclick=()=>{tags=[];q="";document.getElementById("q").value="";render()};
@@ -1084,7 +1377,7 @@ document.addEventListener("input",e=>{const t=e.target;if(t.matches("textarea[da
 document.getElementById("copy").onclick=async()=>{
   const qs=buildQuestions();
   const wl=withoutList().flatMap(x=>x.items.map(i=>`${x.d[2]} · without ${i.lab}? → ${ans[wkey(x.d,i.t)]||"(not asked yet)"}`));
-  const txt="YŪGEN DIETARIES · CHEF ANSWERS\n\nCAN IT BE DONE WITHOUT?\n"+wl.join("\n")+"\n\nQUESTIONS\n"+qs.map((x,i)=>`${i+1}. [${x.dishes.join(" / ")}] (${x.label}) ${x.text}\n   → ${(ans[x.id]||"").trim()||"(no answer yet)"}`).join("\n\n");
+  const txt="YŪGEN DIETARIES · CHEF & SOMM ANSWERS\n\nCAN IT BE DONE WITHOUT?\n"+wl.join("\n")+"\n\nQUESTIONS\n"+qs.map((x,i)=>`${i+1}. [${x.dishes.join(" / ")}] (${x.label}) ${x.text}\n   → ${(ans[x.id]||"").trim()||"(no answer yet)"}`).join("\n\n");
   const msg=document.getElementById("copied");msg.hidden=false;
   try{await navigator.clipboard.writeText(txt);msg.textContent="Copied. Paste it to Claude in the chat."}
   catch(err){msg.innerHTML="Copy didn't work here. Select the text below and copy it:<textarea rows='8' style='margin-top:6px'>"+esc(txt)+"</textarea>"}
@@ -1092,5 +1385,4 @@ document.getElementById("copy").onclick=async()=>{
 render();
 </script>
 
-</body>
-</html>
+</body></html>
