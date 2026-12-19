@@ -1,4 +1,5 @@
 <!doctype html><html><head><meta charset=utf8><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Yūgen"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#111111"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Crect width=%22180%22 height=%22180%22 rx=%2236%22 fill=%22%23111%22/%3E%3Ctext x=%2290%22 y=%22118%22 font-size=%2296%22 text-anchor=%22middle%22 fill=%22%23e8d3a0%22 font-family=%22serif%22%3E幽%3C/text%3E%3C/svg%3E"><link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 180 180%22%3E%3Crect width=%22180%22 height=%22180%22 rx=%2236%22 fill=%22%23111%22/%3E%3Ctext x=%2290%22 y=%22118%22 font-size=%2296%22 text-anchor=%22middle%22 fill=%22%23e8d3a0%22 font-family=%22serif%22%3E幽%3C/text%3E%3C/svg%3E"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.wtop{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-bottom:4px}.wglass{font-weight:700;font-size:.8rem;letter-spacing:.02em;padding:3px 9px;border-radius:99px;background:#7a1f3d;color:#fff}.wpour{display:flex;gap:8px;flex-wrap:wrap;font-size:.85rem}.wpour i{font-style:normal;opacity:.65}.wbox{border:1px solid rgba(122,31,61,.25);background:rgba(122,31,61,.06);border-radius:12px;padding:10px}.wbt{font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:#7a1f3d;margin-bottom:6px}.wbg{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:6px}.wtile{background:#fff;border-radius:9px;padding:7px 9px;display:flex;flex-direction:column}.wtile i{font-style:normal;font-size:.72rem;opacity:.6}.wtile b{font-size:1.1rem}.wtile small{font-size:.68rem;color:#a33}.wtile.big{grid-column:1/-1}.wcur{background:rgba(200,160,60,.1);border-radius:10px;padding:8px 10px}.wmore summary{cursor:pointer;font-size:.8rem;opacity:.7;margin-top:4px}.wdl{margin-top:4px}
+.mfil{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px}.mfb{border:1.5px solid rgba(0,0,0,.12);background:#fff;border-radius:99px;padding:7px 12px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;color:inherit}.mfb b{margin-left:3px}.mfb[aria-pressed="true"]{background:#1a1a1a;color:#fff;border-color:#1a1a1a}
 </style></head><body>
 <title>Yūgen Dietaries</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -701,7 +702,7 @@ const ROLES=[
 const roleOf=t=>{for(const [r,x] of ROLES)if(r.test(t))return x;return ""};
 
 /* ---------- state ---------- */
-let sel=new Set(),menu="all",tab="menu",hideNo=false,q="",ans={},custom=[],tags=[],imode="avoid";
+let mf="all";let sel=new Set(),menu="all",tab="menu",hideNo=false,q="",ans={},custom=[],tags=[],imode="avoid";
 try{const s=JSON.parse(localStorage.getItem("yd3")||"{}");if(s.sel)sel=new Set(s.sel.filter(k=>LBL[k]));if(s.menu)menu=s.menu;if(s.tab)tab=s.tab;if(s.ans)ans=s.ans;if(s.custom)custom=s.custom;if(s.tags)tags=s.tags;if(s.imode)imode=s.imode;if(s.hideNo)hideNo=true}catch(e){}
 function save(){try{localStorage.setItem("yd3",JSON.stringify({sel:[...sel],menu,tab,ans,custom,tags,imode,hideNo}))}catch(e){}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -992,6 +993,7 @@ function renderMenu(){
       const e=evalItem(it,keys,T);
       if(active){if(e.w==="O"||e.w==="P")cnt.ok++;else cnt[e.w]++}
       if(active&&hideNo&&e.w==="N")return;
+      if(active&&mf!=="all"&&((e.w==="O"||e.w==="P")?"ok":e.w)!==mf)return;
       const tg=[];
       if(active){
         // ✕ contains: one short line per ingredient, details on tap
@@ -1029,11 +1031,12 @@ function renderMenu(){
       it.refs.forEach(d=>det+=`<div class="dish-desc"><div><b>${esc(d[2])}:</b> ${esc(d[3])}</div><div><b>Components:</b> ${esc(d[4])}</div></div>`);
       items+=`<details class="mi st-${active?e.w:"O"}"><summary><div class="mrow"><span class="mname">${ok}${esc(it[0])}${it[1]?` <span class="orig">(${it[1]})</span>`:""}</span>${it[2]?`<span class="mprice">${esc(it[2])}</span>`:""}</div>${it[3]?`<div class="mdesc">${esc(it[3])}</div>`:""}${tg.length?`<div class="mtags">${tg.join("")}</div>`:""}</summary><div class="body">${det}</div></details>`;
     });
-    if(!items&&!sc.foot)return;
+    if(!items&&(!sc.foot||(active&&mf!=="all")))return;
     body+=`<section class="msec"><div class="mlabel">${esc(sc.sec)}</div><div class="mitems">${sc.note?`<div class="mnote" style="padding:0 0 4px">${esc(sc.note)}</div>`:""}${items||'<div class="mnote">Nothing here for this table.</div>'}${sc.foot?`<div class="mfoot">${esc(sc.foot)}</div>`:""}</div></section>`;
   });
   let top=`<div class="mtop">`;
-  if(active)top+=`<div class="mcount"><span class="s-ok">✓ ${cnt.ok}</span><span class="s-mod">↺ ${cnt.M}</span><span class="s-ask">? ${cnt.A}</span><span class="s-no">✕ ${cnt.N}</span></div><button type="button" class="toggle" id="hideNo" aria-pressed="${hideNo}">${hideNo?"Show":"Hide"} ✕ dishes</button>`;
+  if(active){const F=[["all","All",cnt.ok+cnt.M+cnt.A+cnt.N,""],["ok","✓ Can have",cnt.ok,"s-ok"],["M","↺ Can be done without",cnt.M,"s-mod"],["A","? Ask",cnt.A,"s-ask"],["N","✕ Contains",cnt.N,"s-no"]];
+    top+=`<div class="mfil">${F.map(([k,l,n,c])=>`<button type="button" class="mfb ${c}" data-mf="${k}" aria-pressed="${mf===k}">${l} <b>${n}</b></button>`).join("")}</div>`;}
   else top+=`<div class="hint">Choose the table's needs above and the menu marks itself. Tap any dish to see what's in it.</div>`;
   top+=`</div>`;
   out.innerHTML=`<div class="menu-card">${top}${body}<div class="hint" style="padding-bottom:10px">↺ means the Food Notes say the kitchen can adapt it: always confirm with the chef when you send the order. (A) (I) (M) as printed on the menu: probably Australian, Imported, Mixed. ≠ Food Notes means the printed menu and the notes disagree; ask the kitchen.</div></div>`;
@@ -1366,6 +1369,7 @@ document.addEventListener("click",e=>{
   const yn=e.target.closest(".ynb[data-w]");
   if(yn){const k=yn.dataset.w;ans[k]=ans[k]===yn.dataset.v?"":yn.dataset.v;if(!ans[k])delete ans[k];const y=window.scrollY;render();window.scrollTo(0,y);return}
   if(e.target.closest("#hideNo")){hideNo=!hideNo;render();return}
+  const mfb=e.target.closest(".mfb[data-mf]");if(mfb){mf=mfb.dataset.mf;hideNo=false;render();return}
   const tg=e.target.closest(".tag[data-x]");
   if(tg){tags=tags.filter(t=>t!==tg.dataset.x);render();return}
   const rm=e.target.closest(".rm[data-rm]");
